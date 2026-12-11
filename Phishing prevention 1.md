@@ -36,7 +36,10 @@ Again as always since i cannot post the answer myself and since i have already g
 
 Modern methods used to counter phishing:
 1/ Email filtering based on IP and domain reputation
+
 2/  Secure Email Gateways or SEGS that scan messages to detect spoofing attempts,impersonation attempts,etc
+
 3/ Link Rewriting: Replaces suspicious or unknown URLs with safe, redirected ones, giving the system time to scan and verify the link.
+
 4/ Sandboxing: isolating and testing malicious attachments in a safe and secure environment
 
